@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>You're registered | Speak Easy Charlotte</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" href="logo.jpg"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  :root { --cream:#FFEFD5; --paper:#FFF8EA; --navy:#10233B; --red:#A82427; --muted:#3d4c61; }
+  body { background:var(--cream); color:var(--navy); font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; line-height:1.5; }
+  .sheet { max-width:680px; margin:0 auto; padding:26px 22px 56px; }
+  .top { padding-bottom:18px; border-bottom:2px solid var(--navy); }
+  .top img { width:min(260px,60vw); height:auto; display:block; }
+  h1 { font-size:clamp(2rem,8vw,3.1rem); font-weight:800; line-height:1.05; letter-spacing:-1px; margin:26px 0 10px; }
+  .lead { font-size:1.15rem; }
+  .card { background:var(--paper); border:2px solid var(--navy); padding:20px; margin-top:24px; }
+  .card h2 { color:var(--red); font-size:.9rem; letter-spacing:.6px; text-transform:uppercase; font-weight:800; margin:14px 0 4px; }
+  .card h2:first-child { margin-top:0; }
+  .card p { font-size:1.12rem; font-weight:600; }
+  .card small { display:block; font-size:.95rem; color:var(--muted); font-weight:500; margin-top:4px; }
+  a { color:var(--navy); font-weight:700; }
+  .back { display:inline-block; margin-top:26px; }
+  .rule { height:5px; background:var(--red); margin-top:24px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="top"><a href="/"><img src="brand/flyer-logo.png" width="576" height="228" alt="Speak Easy Charlotte"/></a></div>
+  <h1 data-t="h1">You're in. See you in class.</h1>
+  <p class="lead" data-t="lead">We saved your place. Come to the class you picked, or any class that works for you.</p>
+  <div class="card">
+    <h2 data-t="when_h">Class times</h2>
+    <p><span data-t="t1">Monday &amp; Wednesday</span> &nbsp;5:30 PM<br/><span data-t="t2">Friday</span> &nbsp;5:30 PM &amp; 7:00 PM</p>
+    <h2 data-t="where_h">Where</h2>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=2600+Central+Avenue+Suite+G+Charlotte+NC+28205" target="_blank" rel="noopener">2600 Central Avenue, Suite G, Charlotte, NC 28205</a></p>
+    <small data-t="sign">Look for the Central City Comics sign. That's us.</small>
+    <h2 data-t="bring_h">What to bring</h2>
+    <p data-t="bring">$5 for your first class. Pay at the door.</p>
+  </div>
+  <p style="margin-top:22px;"><span data-t="q">Questions?</span> <a href="tel:8038816626">803.881.6626</a> &nbsp;·&nbsp; <a href="mailto:speak.easy.columbia@gmail.com">speak.easy.columbia@gmail.com</a></p>
+  <a class="back" href="/" data-t="back">Back to speakeasyclt.com</a>
+  <div class="rule"></div>
+</div>
+<script>
+var T = {
+  en: { h1:"You're in. See you in class.", lead:"We saved your place. Come to the class you picked, or any class that works for you.",
+        when_h:"Class times", t1:"Monday & Wednesday", t2:"Friday", where_h:"Where", sign:"Look for the Central City Comics sign. That's us.",
+        bring_h:"What to bring", bring:"$5 for your first class. Pay at the door.", q:"Questions?", back:"Back to speakeasyclt.com" },
+  es: { h1:"Listo. Nos vemos en clase.", lead:"Guardamos tu lugar. Ven a la clase que elegiste, o a cualquier clase que te quede bien.",
+        when_h:"Horario", t1:"Lunes y miércoles", t2:"Viernes", where_h:"Dónde", sign:"Busca el letrero de Central City Comics. Somos nosotros.",
+        bring_h:"Qué traer", bring:"$5 por tu primera clase. Pagas en la puerta.", q:"¿Preguntas?", back:"Volver a speakeasyclt.com" }
+};
+(function () {
+  var l = null; try { l = localStorage.getItem('se-lang'); } catch (e) {}
+  if (!l) l = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  if (!T[l]) l = 'en';
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(function (el) { var v = T[l][el.getAttribute('data-t')]; if (v !== undefined) el.textContent = v; });
+})();
+</script>
+</body>
+</html>

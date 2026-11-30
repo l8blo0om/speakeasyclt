@@ -3,3 +3,7 @@
 /games             /games.html        200
 /curriculum.html   /curriculum        301!
 /curriculum        /curriculum.html   200
+/register.html     /register          301!
+/register          /register.html     200
+/thanks.html       /thanks            301!
+/thanks            /thanks.html       200

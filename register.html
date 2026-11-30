@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Register | American English Classes in Charlotte | Speak Easy Charlotte</title>
+<meta name="description" content="American English classes for adults in Charlotte, NC. Monday and Wednesday 5:30 PM, Friday 5:30 PM and 7:00 PM. Your first class is $5. Register here."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://speakeasyclt.com/register"/>
+<meta property="og:title" content="Want to improve your English? | Speak Easy Charlotte"/>
+<meta property="og:description" content="American English classes for adults. Your first class is $5. 2600 Central Avenue, Suite G, Charlotte."/>
+<meta property="og:image" content="https://speakeasyclt.com/brand/register-hero.jpg"/>
+<link rel="icon" href="logo.jpg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  :root { --cream:#FFEFD5; --paper:#FFF8EA; --navy:#10233B; --red:#A82427; --line:#10233B; --muted:#3d4c61; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--cream); color:var(--navy); font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; line-height:1.45; -webkit-font-smoothing:antialiased; }
+  .sheet { max-width:820px; margin:0 auto; padding:26px 28px 56px; }
+
+  /* header — same as the flyer */
+  .top { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:18px; border-bottom:2px solid var(--line); }
+  .top img { width:min(280px,52vw); height:auto; display:block; }
+  .top .where { text-align:right; }
+  .top .where b { display:block; font-size:1.02rem; letter-spacing:.5px; }
+  .top .where span { font-size:.95rem; color:var(--muted); }
+  .lang { display:flex; gap:6px; justify-content:flex-end; margin-top:10px; }
+  .lang button { font:inherit; font-size:.8rem; font-weight:700; padding:5px 11px; border:2px solid var(--navy); background:transparent; color:var(--navy); border-radius:999px; cursor:pointer; }
+  .lang button.on { background:var(--navy); color:var(--cream); }
+
+  h1 { font-size:clamp(2.1rem,7.4vw,3.5rem); font-weight:800; line-height:1.05; letter-spacing:-1px; margin:22px 0 8px; }
+  .sub { color:var(--red); font-size:clamp(1.35rem,4.4vw,2rem); font-weight:700; line-height:1.15; }
+  .prof { font-size:clamp(1.02rem,3vw,1.25rem); margin-top:6px; }
+  .hero { display:block; width:100%; height:auto; margin:20px 0 6px; }
+
+  .icons { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; padding:16px 0 18px; border-bottom:1.5px solid var(--line); text-align:center; }
+  .icons svg { width:34px; height:34px; stroke:var(--navy); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .icons div { font-size:.86rem; font-weight:500; }
+
+  .prices { display:grid; grid-template-columns:1.25fr 1fr 1.25fr; gap:0; padding:18px 0; border-bottom:2px solid var(--line); }
+  .prices > div { padding:2px 18px; border-left:1.5px solid var(--line); }
+  .prices > div:first-child { border-left:none; padding-left:0; display:flex; align-items:center; gap:14px; }
+  .prices .big { font-size:clamp(2.6rem,9vw,3.9rem); font-weight:800; color:var(--red); line-height:1; }
+  .prices .first { font-size:clamp(1.05rem,3.4vw,1.45rem); font-weight:700; line-height:1.15; }
+  .prices .amt { font-size:clamp(1.5rem,5vw,2.2rem); font-weight:800; line-height:1.1; }
+  .prices .lbl { font-size:.98rem; color:var(--muted); }
+
+  .info { display:grid; grid-template-columns:1fr 1fr; gap:22px; padding:20px 0 6px; }
+  .info h2 { font-size:.9rem; letter-spacing:.6px; text-transform:uppercase; color:var(--red); font-weight:800; margin-bottom:6px; }
+  .info p { font-size:clamp(1.05rem,3.2vw,1.3rem); font-weight:600; line-height:1.35; }
+  .info p.addr { font-weight:500; }
+  .info small { display:block; margin-top:6px; font-size:.92rem; color:var(--muted); font-weight:500; }
+  .info a { color:inherit; }
+
+  /* the form */
+  .reg { background:var(--paper); border:2px solid var(--line); margin-top:24px; padding:24px 22px 26px; }
+  .reg h2 { color:var(--red); font-size:clamp(1.4rem,5vw,1.9rem); font-weight:800; letter-spacing:.3px; text-transform:uppercase; }
+  .reg .lead { margin:4px 0 18px; font-size:1.02rem; color:var(--muted); }
+  label { display:block; font-weight:700; font-size:.98rem; margin:14px 0 6px; }
+  label .opt { font-weight:500; color:var(--muted); }
+  input[type=text], input[type=tel], select {
+    width:100%; font:inherit; font-size:1.05rem; padding:13px 12px; color:var(--navy);
+    background:#fff; border:2px solid var(--navy); border-radius:0; appearance:none; -webkit-appearance:none; }
+  select { background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);
+    background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%; background-size:6px 6px; background-repeat:no-repeat; padding-right:40px; }
+  input:focus, select:focus { outline:3px solid #E9B93F; outline-offset:1px; }
+  fieldset { border:none; margin-top:14px; }
+  legend { font-weight:700; font-size:.98rem; margin-bottom:8px; padding:0; }
+  .choices { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .choices label { margin:0; display:flex; align-items:center; gap:10px; font-weight:600; padding:12px 12px; background:#fff; border:2px solid var(--navy); cursor:pointer; }
+  .choices input { width:20px; height:20px; accent-color:var(--red); flex:none; }
+  .choices label:has(input:checked) { background:var(--navy); color:var(--cream); }
+  .hp { position:absolute; left:-9999px; }
+  button.go { margin-top:22px; width:100%; font:inherit; font-size:1.2rem; font-weight:800; letter-spacing:.5px; text-transform:uppercase;
+    padding:16px; color:#fff; background:var(--red); border:2px solid var(--navy); box-shadow:5px 5px 0 var(--navy); cursor:pointer; }
+  button.go:active { transform:translate(3px,3px); box-shadow:2px 2px 0 var(--navy); }
+  .pay { margin-top:14px; font-size:.95rem; color:var(--muted); text-align:center; }
+
+  .or { margin-top:26px; padding-top:18px; border-top:1.5px solid var(--line); font-size:1.02rem; }
+  .or a { color:var(--navy); font-weight:700; }
+  .site { display:inline-block; margin-top:20px; font-size:1.25rem; font-weight:800; color:var(--navy); text-decoration:none; }
+  .rule { height:5px; background:var(--red); margin-top:22px; }
+
+  @media (max-width:640px) {
+    .sheet { padding:18px 16px 44px; }
+    .top { gap:10px; }
+    .top img { width:41vw; }
+    .top .where b { font-size:.9rem; }
+    .top .where span { font-size:.82rem; }
+    .lang button { font-size:.74rem; padding:4px 9px; }
+    .icons { grid-template-columns:repeat(3,1fr); row-gap:14px; }
+    .prices { grid-template-columns:1fr 1fr; row-gap:14px; }
+    .prices > div:first-child { grid-column:1 / -1; }
+    .prices > div:nth-child(2) { border-left:none; padding-left:0; }
+    .info { grid-template-columns:1fr; gap:16px; }
+    .choices { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="top">
+    <a href="/"><img src="brand/flyer-logo.png" width="576" height="228" alt="Speak Easy Charlotte"/></a>
+    <div class="where">
+      <b>CHARLOTTE, NC</b>
+      <span data-t="where_sub">Adult English classes</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="es">Español</button>
+      </div>
+    </div>
+  </div>
+
+  <h1 data-t="h1">Want to improve your English?</h1>
+  <div class="sub" data-t="sub">American English Classes</div>
+  <p class="prof" data-t="prof">Learn with a university professor.</p>
+
+  <img class="hero" src="brand/register-hero.jpg" width="1470" height="481" alt="Three adults talking and laughing together in class"/>
+
+  <div class="icons">
+    <div><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.3-4.5-1.8-8-1.8v13.6c3.5 0 6 .5 8 1.8 2-1.3 4.5-1.8 8-1.8V4.2c-3.5 0-6 .5-8 1.8zM12 6v13.6"/></svg><div data-t="i1">Vocabulary</div></div>
+    <div><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h5"/></svg><div data-t="i2">Grammar</div></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg><div data-t="i3">Pronunciation</div></div>
+    <div><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><div data-t="i4">Accent training</div></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 4.5h11v8H8l-4 3.5zM15 9h5v10.5l-3.5-3H10v-4"/></svg><div data-t="i5">Conversation</div></div>
+    <div><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M12 4v16M4 12h16"/><circle cx="8" cy="8" r=".6"/><circle cx="16" cy="16" r=".6"/></svg><div data-t="i6">Games</div></div>
+  </div>
+
+  <div class="prices">
+    <div><span class="big">$5</span><span class="first" data-t="p1">Your first class</span></div>
+    <div><div class="amt">$10</div><div class="lbl" data-t="p2">Per class</div></div>
+    <div><div class="amt" data-t="p3a">$50/month</div><div class="lbl" data-t="p3">Unlimited classes</div></div>
+  </div>
+
+  <div class="info">
+    <div>
+      <h2 data-t="times_h">Class times</h2>
+      <p><span data-t="t1">Monday &amp; Wednesday</span> &nbsp;5:30 PM<br/><span data-t="t2">Friday</span> &nbsp;5:30 PM &amp; 7:00 PM</p>
+    </div>
+    <div>
+      <h2 data-t="where_h">Where</h2>
+      <p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=2600+Central+Avenue+Suite+G+Charlotte+NC+28205" target="_blank" rel="noopener">2600 Central Avenue, Suite G<br/>Charlotte, NC 28205</a></p>
+      <small data-t="sign">Look for the Central City Comics sign. That's us.</small>
+    </div>
+  </div>
+
+  <form class="reg" id="register" name="register" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company">
+    <input type="hidden" name="form-name" value="register"/>
+    <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"/></label></p>
+    <input type="hidden" name="page-language" id="pageLang" value="en"/>
+
+    <h2 data-t="reg_h">Register today</h2>
+    <p class="lead" data-t="reg_lead">Tell us you're coming. It takes one minute.</p>
+
+    <label for="f-name" data-t="l_name">Your name</label>
+    <input id="f-name" type="text" name="name" autocomplete="name" required/>
+
+    <label for="f-phone" data-t="l_phone">Phone number</label>
+    <input id="f-phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" required/>
+
+    <fieldset>
+      <legend data-t="l_class">Which class do you want to try first?</legend>
+      <div class="choices">
+        <label><input type="radio" name="class" value="Monday 5:30 PM" required/><span><span data-t="d_mon">Monday</span> 5:30 PM</span></label>
+        <label><input type="radio" name="class" value="Wednesday 5:30 PM"/><span><span data-t="d_wed">Wednesday</span> 5:30 PM</span></label>
+        <label><input type="radio" name="class" value="Friday 5:30 PM"/><span><span data-t="d_fri">Friday</span> 5:30 PM</span></label>
+        <label><input type="radio" name="class" value="Friday 7:00 PM"/><span><span data-t="d_fri2">Friday</span> 7:00 PM</span></label>
+      </div>
+    </fieldset>
+
+    <label for="f-lang"><span data-t="l_lang">Your first language</span> <span class="opt" data-t="optional">(optional)</span></label>
+    <input id="f-lang" type="text" name="first-language" autocomplete="off"/>
+
+    <label for="f-how"><span data-t="l_how">How did you hear about us?</span> <span class="opt" data-t="optional2">(optional)</span></label>
+    <select id="f-how" name="heard-from">
+      <option value="" data-t="h0">Choose one</option>
+      <option value="Flyer" data-t="h1o">A flyer</option>
+      <option value="Friend or family" data-t="h2o">A friend or family member</option>
+      <option value="Facebook or Instagram" data-t="h3o">Facebook or Instagram</option>
+      <option value="WhatsApp" data-t="h4o">WhatsApp</option>
+      <option value="Google" data-t="h5o">Google</option>
+      <option value="Walked by" data-t="h6o">I walked by</option>
+      <option value="Other" data-t="h7o">Other</option>
+    </select>
+
+    <button class="go" type="submit" data-t="go">Save my place</button>
+    <p class="pay" data-t="pay">No payment now. You pay $5 at the door for your first class.</p>
+  </form>
+
+  <p class="or"><span data-t="or">Prefer to talk to a person?</span>
+    <a href="tel:8038816626">803.881.6626</a> &nbsp;·&nbsp;
+    <a href="mailto:speak.easy.columbia@gmail.com">speak.easy.columbia@gmail.com</a></p>
+
+  <a class="site" href="/">speakeasyclt.com</a>
+  <div class="rule"></div>
+</div>
+
+<script>
+const T = {
+  en: {
+    where_sub:"Adult English classes", h1:"Want to improve your English?", sub:"American English Classes",
+    prof:"Learn with a university professor.",
+    i1:"Vocabulary", i2:"Grammar", i3:"Pronunciation", i4:"Accent training", i5:"Conversation", i6:"Games",
+    p1:"Your first class", p2:"Per class", p3a:"$50/month", p3:"Unlimited classes",
+    times_h:"Class times", t1:"Monday & Wednesday", t2:"Friday", where_h:"Where",
+    sign:"Look for the Central City Comics sign. That's us.",
+    reg_h:"Register today", reg_lead:"Tell us you're coming. It takes one minute.",
+    l_name:"Your name", l_phone:"Phone number", l_class:"Which class do you want to try first?",
+    d_mon:"Monday", d_wed:"Wednesday", d_fri:"Friday", d_fri2:"Friday",
+    l_lang:"Your first language", optional:"(optional)", l_how:"How did you hear about us?", optional2:"(optional)",
+    h0:"Choose one", h1o:"A flyer", h2o:"A friend or family member", h3o:"Facebook or Instagram", h4o:"WhatsApp", h5o:"Google", h6o:"I walked by", h7o:"Other",
+    go:"Save my place", pay:"No payment now. You pay $5 at the door for your first class.",
+    or:"Prefer to talk to a person?"
+  },
+  es: {
+    where_sub:"Clases de inglés para adultos", h1:"¿Quieres mejorar tu inglés?", sub:"Clases de inglés americano",
+    prof:"Aprende con docente de universidad.",
+    i1:"Vocabulario", i2:"Gramática", i3:"Pronunciación", i4:"Acento", i5:"Conversación", i6:"Juegos",
+    p1:"Tu primera clase", p2:"Por clase", p3a:"$50 al mes", p3:"Clases ilimitadas",
+    times_h:"Horario", t1:"Lunes y miércoles", t2:"Viernes", where_h:"Dónde",
+    sign:"Busca el letrero de Central City Comics. Somos nosotros.",
+    reg_h:"Regístrate hoy", reg_lead:"Avísanos que vienes. Toma un minuto.",
+    l_name:"Tu nombre", l_phone:"Número de teléfono", l_class:"¿Qué clase quieres probar primero?",
+    d_mon:"Lunes", d_wed:"Miércoles", d_fri:"Viernes", d_fri2:"Viernes",
+    l_lang:"Tu primer idioma", optional:"(opcional)", l_how:"¿Cómo supiste de nosotros?", optional2:"(opcional)",
+    h0:"Elige una opción", h1o:"Un volante", h2o:"Un amigo o familiar", h3o:"Facebook o Instagram", h4o:"WhatsApp", h5o:"Google", h6o:"Pasé por ahí", h7o:"Otro",
+    go:"Guardar mi lugar", pay:"No pagas ahora. Pagas $5 en la puerta por tu primera clase.",
+    or:"¿Prefieres hablar con una persona?"
+  }
+};
+function setLang(l) {
+  if (!T[l]) l = 'en';
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(function (el) {
+    var v = T[l][el.getAttribute('data-t')];
+    if (v !== undefined) el.textContent = v;
+  });
+  document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === l); });
+  document.getElementById('pageLang').value = l;
+  try { localStorage.setItem('se-lang', l); } catch (e) {}
+}
+document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+(function () {
+  var saved = null; try { saved = localStorage.getItem('se-lang'); } catch (e) {}
+  var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  setLang(saved || (T[nav] ? nav : 'en'));
+})();
+</script>
+</body>
+</html>
